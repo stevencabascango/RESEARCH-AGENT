@@ -69,3 +69,7 @@ Skills live as `SKILL.md` files in the following directories:
 - `.agents/skills/` - symlink for Codex compatibility
 
 Each skill can be invoked directly, for example `/reinvent-from-scratch compactness --stages 10` or `$deep-dive-a-mental-model-in-a-field duality in functional analysis`.
+
+## Investigación matemática autónoma
+
+When the user asks to continue the autonomous mathematics research (“continúa la investigación autónoma”), read [the research instructions](Investigacion_Codex/AGENTS.md) and the latest entry in [the research log](Investigacion_Codex/Bitacora_de_investigacion.md). Work in `Investigacion_Codex/` and follow its verification steps. Other tasks keep their usual workflow.
