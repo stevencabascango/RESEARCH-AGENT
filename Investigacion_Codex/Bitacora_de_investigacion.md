@@ -90,3 +90,13 @@ assert sum(len(set(zip(f[:3], g[:3]))) == 3
 assert all(f[1] == f[3] for f in filas)
 assert reglas((2, -1, 0, 0))[1::2] == (False, True)
 ```
+
+## 002 · 19 de diciembre de 2026 · ¿Qué observación decide la incidencia de dos rectas?
+
+En la carta de gráficas de ℂℙ³, dos rectas se cortan si y solo si det(A−B) = 0, contando la coincidencia como incidencia. Para matrices ocultas, preguntar en cada dirección si (A−B)v = 0 falla en general incluso con adaptación determinista finita. En cambio, cuatro intensidades exactas ‖(A−B)v‖² bien elegidas son necesarias y suficientes en el peor caso para matrices complejas 2 × 2 sin traza de Gram conocida. La prueba compara la identidad con una matriz singular indistinguible en tres consultas.
+
+**Evidencia.** En 625 matrices, las mismas cuatro direcciones detectaron 96 de 144 cruces puntuales por ceros y los 144 por polarización. La comprobación exterior coincidió en todos los casos. Todas las direcciones reales juntas pueden omitir una fase. La intensidad tampoco determina por sí sola la posición del cruce. Con ruido arbitrariamente pequeño falla la clasificación universal sin una separación prometida.
+
+**Decisión.** Buscar primero pares indistinguibles y cambiar qué se mide antes de aumentar la muestra. En el ensayo 003 se compararán las cuatro sondas normalizadas con un tetraedro para distinguir rango deficiente de un autovalor mínimo ≥ γ bajo error absoluto ≤ ε.
+
+[Demostraciones, controles y fuentes](ensayos/002/README.md) · [Pruebas](pruebas/test_ensayo_002.py)
