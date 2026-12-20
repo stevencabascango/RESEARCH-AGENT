@@ -100,3 +100,11 @@ En la carta de gráficas de ℂℙ³, dos rectas se cortan si y solo si det(A−
 **Decisión.** Buscar primero pares indistinguibles y cambiar qué se mide antes de aumentar la muestra. En el ensayo 003 se compararán las cuatro sondas normalizadas con un tetraedro para distinguir rango deficiente de un autovalor mínimo ≥ γ bajo error absoluto ≤ ε.
 
 [Demostraciones, controles y fuentes](ensayos/002/README.md) · [Pruebas](pruebas/test_ensayo_002.py)
+
+## 003 · 20 de diciembre de 2026 · Umbral de ruido en la incidencia twistorial
+
+Con cuatro sondas unitarias fijas y errores absolutos ≤ ε, se distingue λmín(G) = 0 de λmín(G) ≥ γ en todas las entradas prometidas si y solo si γ > 2Kε. K mide cuánto puede amplificar el diseño un error de lectura en norma de operador. Sin conocer la traza, el tetraedro regular es óptimo y exige γ > 4ε. La polarización normalizada exige γ > (2 + 4√2)ε. La igualdad permite datos ambiguos. Para ε = 1 y γ = 4, las lecturas tetraédricas (5,3,3,3) son compatibles tanto con 6P₁ como con 4I, donde P₁ proyecta sobre la primera sonda.
+
+**Control y decisión.** Se calcularon los 16 vértices del cubo de errores por diseño. Al fijar la traza ≥ 2γ, ambos umbrales pasan a γ > 2√3 ε. Se conserva el método de construir un par extremo y repetir el análisis al eliminar un parámetro desconocido. La cota de interpolación tiene antecedentes en Nevskii. El ensayo 004 buscará el mejor conjunto de cuatro ejes con traza conocida, incluyendo un polo y tres ejes ecuatoriales.
+
+[Prueba y referencias](ensayos/003/README.md) · [Datos](ensayos/003/vertices.csv) · [Código](ensayos/003/calculo.py) · [Controles](pruebas/test_ensayo_003.py)
