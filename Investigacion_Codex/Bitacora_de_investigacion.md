@@ -108,3 +108,11 @@ Con cuatro sondas unitarias fijas y errores absolutos ≤ ε, se distingue λmí
 **Control y decisión.** Se calcularon los 16 vértices del cubo de errores por diseño. Al fijar la traza ≥ 2γ, ambos umbrales pasan a γ > 2√3 ε. Se conserva el método de construir un par extremo y repetir el análisis al eliminar un parámetro desconocido. La cota de interpolación tiene antecedentes en Nevskii. El ensayo 004 buscará el mejor conjunto de cuatro ejes con traza conocida, incluyendo un polo y tres ejes ecuatoriales.
 
 [Prueba y referencias](ensayos/003/README.md) · [Datos](ensayos/003/vertices.csv) · [Código](ensayos/003/calculo.py) · [Controles](pruebas/test_ensayo_003.py)
+
+## 004 · 21 de diciembre de 2026 · Cuatro ejes con traza conocida
+
+Con traza exacta T ≥ 2γ > 0, el diseño óptimo de cuatro sondas fijas es un polo y tres ejes ecuatoriales separados 60°. La distancia mínima entre datos ideales es γ√(3/7) en norma infinito. Se garantiza decidir la incidencia si y solo si γ > 2√(7/3) ε. A igualdad hay colisión. El supremo de ruido admisible supera al del tetraedro en un 13,39 %. Fowler, Tarnai y Gáspár ya conjeturaron esta bipirámide hexagonal en 2002.
+
+**Control y decisión.** La prueba divide los casos por la dependencia lineal de los cuatro vectores. Se comprobaron cinco diseños, 210 cuaternas racionales y una colisión con espinores. Inclinar el polo o subir el ecuador en los ejemplos empeoró el margen. Conviene identificar las simetrías que introduce el dato conocido antes de optimizar. El ensayo 005 determinará cuándo cambia la comparación si la semitraza tiene error δ y se permite invertir ejes.
+
+[Demostración y fuentes](ensayos/004/README.md) · [Datos](ensayos/004/datos.csv) · [Código](ensayos/004/calculo.py) · [Pruebas](pruebas/test_ensayo_004.py)
