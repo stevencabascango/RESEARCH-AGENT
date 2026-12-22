@@ -116,3 +116,11 @@ Con traza exacta T ≥ 2γ > 0, el diseño óptimo de cuatro sondas fijas es un 
 **Control y decisión.** La prueba divide los casos por la dependencia lineal de los cuatro vectores. Se comprobaron cinco diseños, 210 cuaternas racionales y una colisión con espinores. Inclinar el polo o subir el ecuador en los ejemplos empeoró el margen. Conviene identificar las simetrías que introduce el dato conocido antes de optimizar. El ensayo 005 determinará cuándo cambia la comparación si la semitraza tiene error δ y se permite invertir ejes.
 
 [Demostración y fuentes](ensayos/004/README.md) · [Datos](ensayos/004/datos.csv) · [Código](ensayos/004/calculo.py) · [Pruebas](pruebas/test_ensayo_004.py)
+
+## 005 · 22 de diciembre de 2026 · Incidencia con semitraza incierta
+
+Con error δ de semitraza, error ε > 0 por intensidad y d = δ/ε, la bipirámide ecuatorial del 004 supera al tetraedro hasta d ≈ 0,112709. Invertir una ecuatorial reduce el cruce a 0,080919. Al optimizar la altura común del trío se desplaza a 0,119787. El óptimo se demostró entre un polo y tres sondas de igual altura espaciadas 120° para 0 ≤ d ≤ 1/6. Queda abierta la comparación general.
+
+**Control y decisión.** Para ε = 1, δ = 7/60 y γ = 3,46, elevar el trío a 1/12 garantiza decidir donde fallan los dos diseños originales. Se comprobaron 48 casos por vértices racionales y una colisión con espinores. Preservar el error común evita sumar cuatro perturbaciones incompatibles. El ensayo 006 examinará si el óptimo a d = 7/60 resiste perturbaciones asimétricas de alturas y azimuts.
+
+[Demostración y fuentes](ensayos/005/README.md) · [Datos](ensayos/005/datos.csv) · [Código](ensayos/005/calculo.py) · [Pruebas](pruebas/test_ensayo_005.py)
